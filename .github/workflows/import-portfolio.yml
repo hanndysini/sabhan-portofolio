@@ -1,0 +1,40 @@
+
+name: Import portfolio archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "sabhan-3d-portfolio.zip"
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Extract and import complete project
+        run: |
+          set -euo pipefail
+          test -f sabhan-3d-portfolio.zip
+          mkdir -p /tmp/portfolio
+          unzip -q sabhan-3d-portfolio.zip -d /tmp/portfolio
+          PROJECT_DIR="/tmp/portfolio/reactjs18-3d-portfolio-main"
+          test -f "$PROJECT_DIR/package.json"
+          cp -a "$PROJECT_DIR"/. .
+          rm -f sabhan-3d-portfolio.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to import."
+            exit 0
+          fi
+          git commit -m "Import complete 3D portfolio source"
+          git push
