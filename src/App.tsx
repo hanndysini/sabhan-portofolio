@@ -17,7 +17,7 @@ const awards = [
   ["03", "Juara 3 · Indonesia–Singapore Essay Competition", "ISEAC · Tingkat internasional, 2026"],
   ["★", "Best in Prototype", "Indonesia–Singapore Essay Competition, 2026"],
   ["100", "Top 100", "Indonesia–Singapore Essay Competition, 2026"],
-  ["ID", "Delegasi UNDIP · LIDM Divisi IPDP", "Tingkat nasional, 2026"],
+  ["ID", "Lolos Seleksi LIDM · Divisi IPDP", "Seleksi tingkat universitas UNDIP · tidak melanjutkan ke tingkat nasional, 2026"],
   ["★", "Pemenang Social Media Challenge", "Komunitas Academy Kemenkeu, 2026"],
   ["F", "Finalis National Essay Competition", "Career Preparation · BEM FIA UI, 2026"],
   ["F", "Finalis VOLUNTRIP Society Essay Competition", "FPIK IPB, 2026"],
