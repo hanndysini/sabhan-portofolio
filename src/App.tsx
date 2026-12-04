@@ -14,7 +14,7 @@ const experiences = [
 
 const awards = [
   ["02", "Karya Tulis Ilmiah Terbaik", "Research School 3 · BEM UNDIP, 2026"],
-  ["03", "Top 10 · Indonesia–Singapore Essay Competition", "ISEAC · Tingkat internasional, 2026"],
+  ["03", "Juara 3 · Indonesia–Singapore Essay Competition", "ISEAC · Tingkat internasional, 2026"],
   ["★", "Best in Prototype", "Indonesia–Singapore Essay Competition, 2026"],
   ["100", "Top 100", "Indonesia–Singapore Essay Competition, 2026"],
   ["ID", "Delegasi UNDIP · LIDM Divisi IPDP", "Tingkat nasional, 2026"],
