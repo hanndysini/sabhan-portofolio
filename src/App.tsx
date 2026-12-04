@@ -63,7 +63,7 @@ function OrbitalScene() {
   </Canvas>;
 }
 function Eyebrow({ children }: { children: ReactNode }) { return <p className="eyebrow">{children}</p>; }
-function SectionTitle({ kicker, title, sub }: { kicker: string; title: string; sub?: string }) {
+function SectionTitle({ kicker, title, sub }: { kicker: string; title: ReactNode; sub?: string }) {
   return <div className="section-heading"><Eyebrow>{kicker}</Eyebrow><h2>{title}</h2>{sub && <p>{sub}</p>}</div>;
 }
 export default function App() {
