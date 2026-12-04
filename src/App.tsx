@@ -500,28 +500,7 @@ export default function App() {
           ))}
         </div>
 
-        <div className="contribution">
-          <Eyebrow>WHERE I WANT TO CONTRIBUTE</Eyebrow>
 
-          <div>
-            <h3>KPPH</h3>
-            <p>
-              Kajian Perindustrian, Perdagangan, dan Hukum — mendukung HIPMI
-              Insight dan Business Case Lab melalui riset isu
-              industri/perdagangan serta perspektif praktik distribusi produk
-              dan usaha.
-            </p>
-          </div>
-
-          <div>
-            <h3>PEMORA</h3>
-            <p>
-              Pemuda dan Olahraga — mendukung HIPMI Fun Run dan Weekly Activity
-              melalui perencanaan kegiatan, koordinasi teknis, keterlibatan
-              komunitas, dan gagasan aktivitas olahraga inklusif.
-            </p>
-          </div>
-        </div>
       </section>
 
       <footer id="contact" className="footer">
